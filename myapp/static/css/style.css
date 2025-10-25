@@ -1,0 +1,25 @@
+/* style.css Image Processing App */
+
+body {
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+h2 {
+  color: #1a1a1a;
+  font-weight: 600;
+}
+
+.card {
+  border-radius: 1rem;
+  border: none;
+}
+
+.btn {
+  border-radius: 0.5rem;
+  font-weight: 500;
+}
+
+.img-fluid {
+  border-radius: 1rem;
+  box-shadow: 0 0 12px rgba(0,0,0,0.15);
+}

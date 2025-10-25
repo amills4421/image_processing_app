@@ -1,0 +1,7 @@
+# Ignore image files in the media directory
+media/*.jpg
+media/*.png
+media/*.jpeg
+
+#Ignore environment variables
+.env
